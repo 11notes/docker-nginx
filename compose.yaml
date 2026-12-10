@@ -1,7 +1,7 @@
 name: "nginx"
 services:
   nginx:
-    image: "11notes/nginx:1.30.8"
+    image: "11notes/nginx:1.30.9"
     read_only: true
     environment:
       TZ: "Europe/Zurich"
